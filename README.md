@@ -9,7 +9,7 @@ I built it in 2021 as my minor project in the seventh semester of my B.Tech. It'
 ## How does a report travel?
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Take a photo] --> B[Crop the plate]
   B --> C[App reads the text]
   C --> D{Does it match?}
